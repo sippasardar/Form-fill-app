@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DATA UPDATION FORM UNDER KYC COMPLIANCE</title>
+
+    <link rel="stylesheet" href="kyc_style.css">
+    <link rel="shortcut icon" href="../favicon.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         PRINT / BACK CONTROLS
+    ========================== -->
+
+    <div class="print-controls">
+        <button class="back-btn" onclick="goBack()">
+            ← Back
+        </button>
+
+        <button class="print-btn" onclick="window.print()">
+            🖨 Print Form
+        </button>
+    </div>
+
+
+    <!-- =========================
+         A4 FORM
+    ========================== -->
+
+    <div class="a4-container">
+
+        <div class="form-wrapper">
+
+
+            <!-- =========================
+                 HEADER
+            ========================== -->
+
+            <div class="bank-title-bar">
+                THE SIRSA CENTRAL CO.OPERATIVE BANK LTD
+            </div>
+
+
+            <!-- =========================
+                 FORM SUB HEADER
+            ========================== -->
+
+            <div class="sub-header-row">
+
+                <img
+                    src="hands.jpg"
+                    alt="Handshake Logo"
+                    class="handshake-img"
+                >
+
+                <span class="sub-header-title">
+                    DATA UPDATION FORM UNDER KYC COMPLIANCE
+                </span>
+
+                <img
+                    src="hands.jpg"
+                    alt="Handshake Logo"
+                    class="handshake-img"
+                >
+
+            </div>
+
+
+            <!-- =========================
+                 NAME
+            ========================== -->
+
+            <div class="text-line-row">
+
+                <strong>NAME</strong>
+
+                MR/MS
+
+                <span
+                    id="kycName"
+                    class="value-field"
+                ></span>
+
+            </div>
+
+
+            <!-- =========================
+                 FATHER / HUSBAND NAME
+            ========================== -->
+
+            <div class="text-line-row">
+
+                <strong>
+                    FATHER'S / HUSBAND'S NAME
+                </strong>
+
+                MR
+
+                <span
+                    id="kycFatherName"
+                    class="value-field"
+                ></span>
+
+            </div>
+
+
+            <!-- =========================
+                 MAIN TABLE
+            ========================== -->
+
+            <table class="kyc-table">
+
+
+                <!-- =========================
+                     CUSTOMER ID / ACCOUNT
+                ========================== -->
+
+                <tr>
+
+                    <td class="w-35 font-bold">
+
+                        CUSTOMER ID
+
+                        <span
+                            id="kycCustomerId"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+
+                    <td
+                        colspan="3"
+                        class="w-65 font-bold"
+                    >
+
+                        ACCOUNT NO.
+
+                        <span
+                            id="kycAccountNo"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     ADDRESS HEADER
+                ========================== -->
+
+                <tr>
+
+                    <td
+                        colspan="4"
+                        class="font-bold bg-light"
+                    >
+
+                        MY MAILING ADDRESS IS AS UNDER
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     ADDRESS
+                ========================== -->
+
+                <tr>
+
+                    <td
+                        colspan="4"
+                        class="h-24"
+                    >
+
+                        <strong>ADDRESS---</strong>
+
+                        <span
+                            id="kycAddress"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td
+                        colspan="4"
+                        class="h-24"
+                    >
+
+                        <span
+                            id="kycAddress2"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     TEHSIL / DISTRICT
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+                        TEHSIL
+                    </td>
+
+                    <td>
+                        <span id="kycTehsil">
+                            RANIA
+                        </span>
+                    </td>
+
+                    <td class="font-bold">
+                        DISTT.
+                    </td>
+
+                    <td>
+                        <span id="kycDistrict">
+                            SIRSA
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     PIN / STATE / COUNTRY
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+                        PIN CODE
+                    </td>
+
+                    <td>
+
+                        <span
+                            id="kycPin"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                    <td class="font-bold">
+
+                        STATE
+
+                        <span
+                            id="kycState"
+                            class="val-text"
+                        >
+                            HARYANA
+                        </span>
+
+                    </td>
+
+                    <td class="font-bold">
+
+                        COUNTRY
+
+                        <span
+                            id="kycCountry"
+                            class="val-text"
+                        >
+                            INDIA
+                        </span>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     MOBILE
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+                        MOBILE NO.
+                    </td>
+
+                    <td colspan="3">
+
+                        <span
+                            id="kycMobile"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     EMAIL
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+                        E-MAIL ADDRESS
+                    </td>
+
+                    <td colspan="3">
+
+                        <span
+                            id="kycEmail"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     DOB
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+                        DATE OF BIRTH (DD/MM/YYYY)
+                    </td>
+
+                    <td colspan="3">
+
+                        <span
+                            id="kycDob"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     AADHAAR
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+                        AADHAAR NO.
+                    </td>
+
+                    <td colspan="3">
+
+                        <span
+                            id="kycAadhaar"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     PAN
+                ========================== -->
+
+               <tr>
+    <td class="font-bold">
+        PAN NO.
+    </td>
+
+    <td>
+        <span id="kycPan" class="value-field"></span>
+    </td>
+
+    <td colspan="2" class="no-padding">
+
+        <div class="pan-sub-grid">
+
+            <span class="font-bold">
+                FORM 60/61 (PLEASE TICK)
+            </span>
+
+            <div class="tick-box-wrap">
+                <span>60</span>
+                <div class="sq-box"></div>
+            </div>
+
+            <div class="tick-box-wrap">
+                <span>61</span>
+                <div class="sq-box"></div>
+            </div>
+
+            <div class="tick-box-wrap">
+                <span>NRE</span>
+                <div class="sq-box"></div>
+            </div>
+
+        </div>
+
+    </td>
+</tr>
+
+
+                <!-- =========================
+                     CONSTITUTION
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+                        CONSTITUTION
+                    </td>
+
+
+                    <td
+                        colspan="3"
+                        class="no-padding"
+                    >
+
+                        <div class="const-grid">
+
+                            <span>
+                                INDIVIDUAL
+                            </span>
+
+                            <span>
+                                PARTNERSHIP
+                            </span>
+
+                            <span>
+                                LTD. CO
+                            </span>
+
+                            <span>
+                                TRUST
+                            </span>
+
+                            <span>
+                                OTHER-PL SPECIFY
+                            </span>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     PROOF OF DOCUMENTS
+                ========================== -->
+
+               <!-- =========================
+     PROOF OF DOCUMENTS
+========================== -->
+
+<tr>
+    <td class="font-bold">
+        PROOF OF DOCUMENTS SUBMITTED
+    </td>
+
+    <td colspan="3" class="no-padding">
+        <div class="proof-grid">
+
+            <div class="proof-cell">
+                <strong>1. Aadhaar Card</strong>
+            </div>
+
+            <div class="proof-cell">
+                <strong>2. PAN Card</strong>
+            </div>
+
+            <div class="proof-cell">
+                <strong>3. e-KYC</strong>
+            </div>
+
+            <div class="proof-cell">
+                <strong>4. Family ID</strong>
+            </div>
+
+        </div>
+    </td>
+</tr>
+
+
+                <!-- =========================
+                     SOURCE OF INCOME
+                ========================== -->
+
+                <tr>
+
+                    <td class="font-bold">
+
+                        MAJOR SOURCE OF INCOME
+
+                    </td>
+
+
+                    <td
+                        colspan="3"
+                        class="no-padding"
+                    >
+
+                        <div class="income-grid">
+
+                            <span>
+                                SALARY
+                            </span>
+
+                            <span>
+                                BUSINESS
+                            </span>
+
+                            <span>
+                                P & SELF EMP AGRI
+                            </span>
+
+                            <span>
+                                PENSION
+                            </span>
+
+                            <span>
+                                OTHER
+                            </span>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- =========================
+                     NOMINEE
+                ========================== -->
+
+                <!-- =========================
+     NOMINEE (ONLY NAME, RELATION, AGE)
+========================== -->
+
+<tr>
+    <td class="font-bold align-top">
+        NOMINEE
+    </td>
+
+    <td colspan="3" class="no-padding">
+        <div class="nominee-grid-top">
+
+            <!-- NOMINEE NAME -->
+            <div class="nom-col-1">
+                <strong>NAME --</strong>
+                <span id="kycNomineeName" class="value-field"></span>
+            </div>
+
+            <!-- RELATION -->
+            <div class="nom-col-2">
+                <strong>Relation--</strong>
+                <span id="kycNomineeRelation" class="value-field"></span>
+            </div>
+
+            <!-- AGE -->
+            <div class="nom-col-3">
+                <strong>AGE--</strong>
+                <span id="kycNomineeAge" class="value-field"></span>
+            </div>
+
+        </div>
+    </td>
+</tr>
+
+                <!-- NOMINEE ACCOUNT -->
+
+                <tr>
+
+                    <td
+                        colspan="3"
+                        class="h-30 align-top font-bold"
+                    >
+
+                        ACCOUNT NO.--
+
+                        <span
+                            id="kycNomineeAccount"
+                            class="value-field"
+                        ></span>
+
+                    </td>
+
+                </tr>
+
+
+            </table>
+
+
+            <!-- =========================
+                 SIGNATURE + PHOTO
+            ========================== -->
+
+            <div class="bottom-sig-photo-row">
+
+
+                <!-- SIGNATURE -->
+
+                <div class="sig-area-left">
+
+                    <div class="sig-title">
+                        SIGNATURE
+                    </div>
+
+                    <div class="sig-box-line"></div>
+
+                    <div class="sig-box-line"></div>
+
+                </div>
+
+
+                <!-- PHOTO -->
+
+                <div class="photo-area-right">
+
+                    PHOTO
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="kyc.js"></script>
+
+</body>
+
+</html>

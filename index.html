@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KYC Details</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+<header class="topbar">
+    <div>
+        <h1>KYC Details</h1>
+        <p>Enter details in CAPITAL LETTERS</p>
+    </div>
+
+    <!-- <button onclick="goBack()">← Back</button> -->
+</header>
+
+
+<main class="container">
+
+    <!-- PERSONAL DETAILS -->
+    <section class="card">
+
+        <h2>Personal Details</h2>
+
+        <div class="grid">
+
+            <label>
+                Name
+                <input id="name" type="text" maxlength="40">
+            </label>
+
+            <label>
+                Father's / Husband's Name
+                <input id="fatherName" type="text" maxlength="40">
+            </label>
+
+            <label>
+                Customer ID
+                <input id="customerId" type="text" maxlength="20">
+            </label>
+
+            <label>
+                Account Number
+                <input id="accountNo" type="text" maxlength="20">
+            </label>
+
+            <label>
+                Mobile Number
+                <input id="mobile" type="text" maxlength="10" inputmode="numeric">
+            </label>
+
+            <label>
+                Email Address
+                <input id="email" type="email">
+            </label>
+
+            <label>
+                Date of Birth
+                <input id="dob" type="date">
+            </label>
+
+            <label>
+                Aadhaar Number
+                <input id="aadhaar" type="text" maxlength="12" inputmode="numeric">
+            </label>
+
+            <label>
+                PAN Number
+                <input id="pan" type="text" maxlength="10">
+            </label>
+
+        </div>
+
+    </section>
+
+
+    <!-- ADDRESS -->
+    <section class="card">
+
+        <h2>Mailing Address</h2>
+
+        <div class="grid">
+
+            <label class="full">
+                Address
+                <textarea id="address" rows="3" maxlength="150"></textarea>
+            </label>
+
+            <label>
+                Tehsil
+                <input id="tehsil" value="RANIA">
+            </label>
+
+            <label>
+                District
+                <input id="district" value="SIRSA">
+            </label>
+
+            <label>
+                PIN Code
+                <input id="pin" maxlength="6" inputmode="numeric">
+            </label>
+
+            <label>
+                State
+                <input id="state" value="HARYANA">
+            </label>
+
+            <label>
+                Country
+                <input id="country" value="INDIA">
+            </label>
+
+        </div>
+
+    </section>
+
+
+    <!-- NOMINEE -->
+    <section class="card">
+
+        <h2>Nominee Details</h2>
+
+        <div class="grid">
+
+            <label>
+                Nominee Name
+                <input id="nomineeName" maxlength="40">
+            </label>
+
+            <label>
+                Relation
+                <input id="nomineeRelation" maxlength="20">
+            </label>
+
+            <label>
+                Age
+                <input id="nomineeAge" maxlength="3" inputmode="numeric">
+            </label>
+
+            <label>
+                Account Number
+                <input id="nomineeAccount" maxlength="20">
+            </label>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACTIONS -->
+    <div class="actions">
+
+        <button class="save" onclick="saveData()">
+            💾 Save
+        </button>
+
+        <button class="clear" onclick="clearData()">
+            Clear
+        </button>
+
+        <button class="print" onclick="openKYC()">
+            🖨 Preview & Print
+        </button>
+
+    </div>
+
+    <p id="status"></p>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

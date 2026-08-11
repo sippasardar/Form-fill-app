@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f7;
+    color: #172033;
+}
+
+.topbar {
+    background: #0d1b2a;
+    color: white;
+
+    padding: 16px 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 4px 15px #0002;
+}
+
+.topbar h1 {
+    font-size: 22px;
+}
+
+.topbar p {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.topbar button {
+    border: none;
+    background: white;
+    color: #0d1b2a;
+
+    padding: 10px 15px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.container {
+    width: min(900px, 94%);
+    margin: 25px auto 50px;
+}
+
+.card {
+    background: white;
+
+    padding: 18px;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #d8dee7;
+
+    box-shadow: 0 5px 18px #0000000a;
+}
+
+.card h2 {
+    font-size: 16px;
+
+    color: #0b6b38;
+
+    border-bottom: 2px solid #0b6b38;
+
+    padding-bottom: 8px;
+
+    margin-bottom: 15px;
+}
+
+.grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 13px;
+}
+
+label {
+    font-size: 12px;
+    font-weight: bold;
+
+    color: #475569;
+}
+
+input,
+textarea {
+    display: block;
+
+    width: 100%;
+
+    margin-top: 5px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 7px;
+
+    padding: 10px;
+
+    font-size: 14px;
+
+    font-family: Arial;
+
+    text-transform: uppercase;
+
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #0b7a3b;
+
+    box-shadow: 0 0 0 3px #0b7a3b18;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+.actions {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+    flex-wrap: wrap;
+}
+
+.actions button {
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.save {
+    background: #2563eb;
+}
+
+.clear {
+    background: #dc2626;
+}
+
+.print {
+    background: #0b7a3b;
+}
+
+#status {
+    text-align: center;
+
+    margin-top: 12px;
+
+    color: #15803d;
+
+    font-size: 13px;
+}
+
+
+@media(max-width: 650px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full {
+        grid-column: auto;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 10px;
+    }
+}
